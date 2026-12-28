@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# استبدل الرابط أدناه برابط موقعك الفعلي بعد النشر
-Sitemap: https://cpyzer0.github.io/Qutbi-App/sitemap.xml
+# Sitemap
+Sitemap: https://qutbi-app.vercel.app/sitemap.xml
